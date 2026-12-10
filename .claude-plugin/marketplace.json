@@ -1,0 +1,15 @@
+{
+  "name": "popcons",
+  "description": "The Popcons plugin for Claude Code: animated icons and components installed by your agent.",
+  "owner": {
+    "name": "Popcons",
+    "url": "https://popcons.dev"
+  },
+  "plugins": [
+    {
+      "name": "popcons",
+      "source": "./",
+      "description": "Animated icons, animated React + Tailwind components and style packs, with optional UI sounds, through the Popcons MCP server. Needs a Popcons license."
+    }
+  ]
+}

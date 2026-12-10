@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "popcons": {
+      "type": "http",
+      "url": "https://popcons.dev/api/mcp"
+    }
+  }
+}
