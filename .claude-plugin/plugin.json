@@ -1,7 +1,7 @@
 {
   "name": "popcons",
   "displayName": "Popcons",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Animated icons, animated React + Tailwind components and style packs, with optional UI sounds, installed by Claude through the Popcons MCP server. Needs a Popcons license.",
   "author": {
     "name": "Popcons",
@@ -11,7 +11,7 @@
   "repository": "https://github.com/DarshanKrishna-DK/popcons-plugin",
   "license": "MIT",
   "keywords": ["icons", "animated-icons", "react", "tailwind", "components", "ui-sounds", "lottie", "svg", "mcp"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://popcons.dev/docs/mcp",
   "supportUrl": "https://github.com/DarshanKrishna-DK/popcons-plugin/issues",
   "privacyPolicyUrl": "https://popcons.dev/privacy",

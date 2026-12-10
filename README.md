@@ -12,7 +12,6 @@ Popcons is a library of 800+ animated icons, 550+ animated React + Tailwind comp
 | `.mcp.json` | Adds the remote MCP server `popcons` at `https://popcons.dev/api/mcp` (Streamable HTTP). |
 | `skills/popcons/SKILL.md` | Instructions for Claude: which tool to call for icons, sounds, components and style packs. |
 | `.claude-plugin/marketplace.json` | Lets this repository work as a self-hosted plugin marketplace. |
-| `logo.png` | Listing icon. |
 
 The plugin contains no executable code, hooks or scripts. It does not run anything on your machine.
 
