@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img" aria-label="divider">
+<title>divider</title>
+<style>.r{animation:march 1.6s linear infinite}@keyframes march{to{stroke-dashoffset:-24}}.s{animation:go 9s linear infinite}@keyframes go{from{transform:translateX(-40px)}to{transform:translateX(1240px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path class="r" d="M0 15H1200" stroke="#8b8b96" stroke-width="2" stroke-dasharray="12 12" fill="none"/>
+<g class="s" style="animation-delay:-0.0s"><rect x="0" y="7" width="16" height="16" rx="3" fill="#ff4fa3"/></g>
+<g class="s" style="animation-delay:-2.25s"><rect x="0" y="7" width="16" height="16" rx="3" fill="#ffd53d"/></g>
+<g class="s" style="animation-delay:-4.5s"><rect x="0" y="7" width="16" height="16" rx="3" fill="#2f5bea"/></g>
+<g class="s" style="animation-delay:-6.75s"><rect x="0" y="7" width="16" height="16" rx="3" fill="#8f84ff"/></g>
+</svg>
